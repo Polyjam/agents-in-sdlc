@@ -1,71 +1,69 @@
 ---
-title: "演習 0: 前提条件"
+title: "レッスン 0 - 前提条件"
+description: "Tailspin Toys のコピーを作成し、Copilot CLI ワークショップ用の GitHub Codespace を準備します。"
 authors:
   - geektrainer
-lastUpdated: 2026-06-30
+lastUpdated: 2026-09-18
 ---
 
-Copilot CLI の演習を始める前に、必要な準備を整えます。Tailspin Toys リポジトリの自分用コピーを作成し、[codespace][codespaces] を立ち上げます。次の演習では、その統合ターミナルを使って Copilot CLI をインストールし、実行します。
+Copilot CLI のレッスンを開始する前に、必要な準備を行います。Tailspin Toys リポジトリのコピーを作成し、次のレッスンで Copilot CLI のインストールと実行に使用する統合ターミナルを備えた [codespace][codespaces] を起動します。
 
-## ラボ用リポジトリを設定する
+このレッスンでは、次の作業を行います。
 
-これから作成するコード用にリポジトリのコピーを作成するため、[template][template-repository] からインスタンスを作成します。新しいインスタンスにはラボに必要なすべてのファイルが含まれており、演習を進める間はこのリポジトリを使用します。
+- テンプレートから Tailspin Toys プロジェクトのコピーを作成します。
+- Codespace を作成し、プロジェクトの準備が完了したことを確認します。
 
-1. 新しいブラウザー ウィンドウで、このラボの GitHub リポジトリ `https://github.com/github-samples/tailspin-toys` に移動します。
-2. ラボ用リポジトリ ページの **Use this template** ボタンを選択して、自分用のリポジトリ コピーを作成します。次に **Create a new repository** を選択します。
+## ラボ用リポジトリをセットアップする
 
-    ![「Use this template」ボタン](../../../_images/ex0-use-template.png)
+Tailspin Toys プロジェクトの自分用コピーを作業対象として使用します。[テンプレートリポジトリ][tailspin-template]から、今すぐ作成してください。新しいリポジトリには、ラボに必要なファイルがすべて含まれています。
 
-3. GitHub または Microsoft が主催するイベントの一環としてこのワークショップを進めている場合は、メンターから案内された手順に従ってください。そうでない場合は、GitHub Copilot にアクセスできる organization に新しいリポジトリを作成できます。
-
-    ![リポジトリ テンプレートの設定を入力する画面](../../../_images/ex0-repository-settings.png)
-
-4. 後でラボ内で参照するため、作成したリポジトリ パス（**organization-or-user-name/repository-name**）を控えておいてください。
+1. 新しいブラウザ ウィンドウで [Tailspin Toys テンプレート][tailspin-template]を開きます。
+2. **Use this template**、続いて **Create a new repository** を選択して、リポジトリのコピーを作成します。
+3. GitHub または Microsoft が主催するイベントの一環としてワークショップを受講している場合は、メンターから提供された手順に従ってください。それ以外の場合は、GitHub Copilot にアクセスできる Organization に新しいリポジトリを作成します。
+4. 作成したリポジトリのパス（`organization-or-user-name/repository-name`）をメモします。ワークショップの後半で参照します。
 
 > [!NOTE]
-> **バックログの準備は完了しています**
->
-> テンプレートからリポジトリを作成すると、GitHub issue のバックログが自動的に作成されます。ワークショップ全体を通してこれらの issue を使って作業するため、自分で起票する必要はありません。
+> テンプレートからリポジトリを作成すると、GitHub issues のバックログが自動的に作成されます。ワークショップ全体を通してこれらの issue を使用するため、自分で issue を作成する必要はありません。
+
+ワークショップ テンプレートの新しいコピーを使用してください。リポジトリの指示、アプリケーション コード、テスト、`quality-checks` スキル、および使用するバックログが含まれています。古いコピーを使用する場合は、ファシリテーターに必要なファイルが揃っているか確認してください。
 
 ## Codespace を作成する
 
-次は、codespace を使ってラボの演習を進めます。
+次に Codespace を使用してワークショップを完了します。
 
-[GitHub Codespaces][codespaces] はクラウドベースの開発環境であり、ブラウザーから直接コードの作成、実行、デバッグを行えます。複数のプログラミング言語、拡張機能、ツールに対応したフル機能の IDE を提供します。
+[GitHub Codespaces][codespaces] はクラウドベースの開発環境で、ブラウザーからコードの作成、実行、デバッグを直接行えます。複数のプログラミング言語、拡張機能、ツールをサポートする高機能エディターを利用できます。
 
 1. 新しく作成したリポジトリに移動します。
-2. 緑色の **Code** ボタンを選択します。
+2. **Code** を選択します。
+3. **Codespaces** タブを選択し、**Create codespace on main** を選択します。
+4. Codespace のセットアップが完了するまで待ちます。テンプレートによって、プロジェクトの依存関係、Playwright Chromium、およびローカル データベースがインストールされます。
+5. **Do you trust the authors of the files in this folder?** と表示された場合は、**Trust Folder & Continue** を選択します。
+6. リポジトリのルートでターミナルを開き、アプリケーションを起動します。
 
-    ![「Code」ボタンを選択する](../../../_images/ex0-code-button.png)
+   ```bash
+   npm run dev
+   ```
 
-3. **Codespaces** タブを選択し、**+** ボタンを選択して新しい codespace を作成します。
+7. Codespaces がポート `4321` が利用可能になったことを報告したら、**Open in Browser** を選択し、Tailspin Toys サイトが読み込まれることを確認します。
+8. ターミナルに戻り、<kbd>Ctrl</kbd>+<kbd>C</kbd>で開発サーバーを停止します。
 
-    ![新しい codespace を作成する](../../../_images/ex0-create-codespace.png)
+## 概要と次のステップ
 
-Codespace の作成には数分かかりますが、すべてのサービスを手動でインストールするよりははるかに速く完了します。その間に、次に扱う GitHub Copilot のほかの機能を確認しておくこともできます。
+準備が完了しました。このレッスンでは、次の作業を行いました。
 
-> [!CAUTION]
-> 後続の演習で codespace に戻ります。いまのところは、ブラウザーのタブで開いたままにしておいてください。
+- テンプレートから Tailspin Toys プロジェクトのコピーを作成しました。
+- Codespace を作成し、プロジェクトの準備が完了したことを確認しました。
 
-> [!NOTE]
-> このワークショップは、codespace またはローカルの [dev container][dev-containers] 内で実行する前提で作られています。どちらでも、必要な前提条件がすべてインストールされた環境を用意できるため、スムーズに進められます。ローカルで実行したい場合は、クローンしたリポジトリを VS Code で開き、表示されたら **Reopen in Container** を選択してください。VS Code が、codespace と同じ dev container を構築します。
-
-[codespaces]: https://github.com/features/codespaces
-[dev-containers]: https://code.visualstudio.com/docs/devcontainers/containers
-## まとめ
-
-おめでとうございます。ラボ用リポジトリのコピーを作成できました。さらに、Copilot CLI を使い始めるときに使用する codespace の作成も開始しました。
-
-## 次のステップ
-
-Copilot CLI をインストールし、GitHub アカウントで認証しましょう。[演習 1 - GitHub Copilot CLI のインストール][next-lesson] に進みます。
+次に、Codespace で [GitHub Copilot CLI をインストール][next-lesson]し、GitHub アカウントで認証します。
 
 ## リソース
 
 - [GitHub Codespaces の概要][codespaces]
 - [テンプレートからリポジトリを作成する][template-repository]
-- [Codespaces クイックスタート][codespaces-quickstart]
+- [Codespaces を使ってみる][codespaces-quickstart]
 
+[tailspin-template]: https://github.com/github-samples/tailspin-toys
 [template-repository]: https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-template-repository
 [codespaces-quickstart]: https://docs.github.com/codespaces/getting-started/quickstart
 [next-lesson]: ../1-install-copilot-cli/
+[codespaces]: https://github.com/features/codespaces

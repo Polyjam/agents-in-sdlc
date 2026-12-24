@@ -159,8 +159,8 @@ Cloud agent 과정을 완료했습니다. 이 레슨에서는 다음을 수행�
 
 Cloud agent 과정을 완료했습니다. 계속 학습하려면 다른 환경을 다루는 다음 워크숍을 살펴봅니다.
 
-- 🖥️ **[VS Code 과정](../../vscode/)** — IDE에서 Copilot Chat 에이전트 모드와 MCP 통합을 살펴봅니다.
-- 💻 **[CLI 과정](../../cli/)** — Plan 및 Autopilot 모드, 에이전트 스킬, 사용자 지정 QA 에이전트, Playwright MCP, Agent Merge, 선택적 `/delegate`를 사용해 터미널에서 변경 사항 두 개를 검토하고 전달합니다.
+- 🖥️ [**VS Code 과정**](../../vscode/) — IDE에서 Copilot Chat 에이전트 모드와 MCP 통합을 살펴봅니다.
+- 💻 [**CLI 과정**](../../cli/) — Plan 및 Autopilot 모드, 에이전트 스킬, 사용자 지정 QA 에이전트, Playwright MCP, Agent Merge, 선택적 `/delegate`를 사용해 터미널에서 변경 사항 두 개를 검토하고 전달합니다.
 
 본인의 리포지토리에서 다음 작업을 시도할 수도 있습니다.
 

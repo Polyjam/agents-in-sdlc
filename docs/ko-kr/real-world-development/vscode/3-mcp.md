@@ -28,8 +28,8 @@ lastUpdated: 2026-06-30
 
 널리 사용되는 MCP 서버의 예시는 다음과 같습니다.
 
-- **[GitHub MCP Server](https://github.com/github/github-mcp-server)**: GitHub 리포지토리, 이슈, 풀 리퀘스트를 관리하는 API를 제공합니다. AI 에이전트가 새 리포지토리를 만들고 기존 리포지토리를 업데이트하고 이슈 및 풀 리퀘스트를 관리할 수 있습니다.
-- **[Playwright MCP Server](https://github.com/microsoft/playwright-mcp)**: Playwright를 사용해 브라우저를 자동화합니다. AI 에이전트가 웹 페이지를 열고 양식을 작성하고 버튼을 선택할 수 있습니다.
+- [**GitHub MCP Server**](https://github.com/github/github-mcp-server): GitHub 리포지토리, 이슈, 풀 리퀘스트를 관리하는 API를 제공합니다. AI 에이전트가 새 리포지토리를 만들고 기존 리포지토리를 업데이트하고 이슈 및 풀 리퀘스트를 관리할 수 있습니다.
+- [**Playwright MCP Server**](https://github.com/microsoft/playwright-mcp): Playwright를 사용해 브라우저를 자동화합니다. AI 에이전트가 웹 페이지를 열고 양식을 작성하고 버튼을 선택할 수 있습니다.
 
 다양한 MCP 서버가 있으며, GitHub는 생태계의 검색과 기여를 돕기 위해 [MCP 레지스트리](https://github.com/mcp)를 운영합니다.
 
